@@ -26,7 +26,7 @@ function Service(props){
           </div>
           <div className="times">
             <div className="details">
-              <p>Evening Service: </p><p>6:30 pm</p>
+              <p>Evening Service: </p><p>5:30 pm</p>
             </div>
           </div>
         </div>
@@ -38,17 +38,6 @@ function Service(props){
           <div className="times">
             <div className="details">
               <p>Dawn Service/Prayer: </p><p>5:30 am</p>
-            </div>
-          </div>
-        </div>
-
-        <div className="days">
-          <div className="day">
-            <p>Saturday</p>
-          </div>
-          <div className="times">
-            <div className="details">
-              <p>Prayer Meeting: </p><p>6:00 am</p>
             </div>
           </div>
         </div>
