@@ -8,6 +8,7 @@
 
 .schedule p {
   border-bottom: 1px solid;
+  white-space: nowrap;
 }
 
 .days {
@@ -16,6 +17,7 @@
 
 .day {
   width: 120px;
+  flex-shrink: 0;
 }
 
 .times {
@@ -28,8 +30,10 @@
   flex-direction: row;
 }
 
-.details :first-Child{
-  width: 9rem;
+.details :first-child {
+  min-width: 11.5rem;
+  padding-right: 1rem;
+  flex-shrink: 0;
 }
 
 #sermonVid {
@@ -59,6 +63,21 @@
 @media screen and (max-width: 736px) {
   .cross {
     top: 5px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .schedule {
+    font-size: 0.85rem;
+  }
+
+  .day {
+    width: 85px;
+  }
+
+  .details :first-child {
+    min-width: 10rem;
+    padding-right: 0.75rem;
   }
 }
 
